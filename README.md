@@ -81,6 +81,28 @@ npm run dev
 
 백엔드 `develop`에 명세 변경이 머지되면 Actions에서 **API types → Run workflow**를 실행합니다. 워크플로가 타입 변경 PR을 열거나 갱신합니다. 로컬에서는 `npm run api:types`로 같은 명세를 읽습니다. Amplify는 `develop`을 개발 환경에, `main`을 운영 환경에 배포합니다. [타입 생성 워크플로](.github/workflows/api-types.yml) · [공통 협업 규칙](https://github.com/fs14-team3/.github/blob/main/CONTRIBUTING.md)
 
+## 추가 기능
+
+### 이사 예상 비용 안내
+
+견적 요청 화면에서 이사 유형, 날짜, 주소를 입력하면 예상 비용 범위를 보여 줍니다.
+(기본 요금 + 거리 × km당 요금) × 주말·공휴일 할증을 계산하고, ±15%를 범위로 표시합니다.
+
+| 평일 | 주말 (할증 적용) |
+| --- | --- |
+| <img width="880" height="630" alt="image" src="https://github.com/user-attachments/assets/d5cf5022-a841-4d12-b0ad-c1fa07ba79a5" />
+ | <img width="862" height="631" alt="image" src="https://github.com/user-attachments/assets/e9a344df-0911-4fc8-b51b-0354432943f6" />
+ |
+
+- 주소를 좌표로 바꾼 뒤 직선거리를 구하고 1.3을 곱해 도로 거리에 가깝게 보정했습니다.
+- 계산에 실패하면 카드만 숨기고 견적 요청은 그대로 진행됩니다.
+
+### 기사님 이사 일정 캘린더
+
+기사님 마이페이지에서 확정된 이사 일정을 날짜별로 확인합니다.
+
+<img width="157" height="314" alt="image" src="https://github.com/user-attachments/assets/9bc2ac97-bd87-4ff3-a4b6-77d20c7c1e05" />
+
 ### 원본 
 > **이 레포는 팀 프로젝트 [fs14-team3/moving-fe](https://github.com/fs14-team3/moving-fe)를 포크한 개인 보관용입니다.**
 > 이슈, PR, 코드 리뷰 기록은 원본 레포에서 볼 수 있습니다.
