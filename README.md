@@ -80,3 +80,15 @@ npm run dev
 `npm test`로 Vitest 테스트를, `npm run build`로 프로덕션 빌드를 실행합니다. 타입 검사는 `npm run typecheck`, 정적 검사는 `npm run lint`, `npm run knip`, `npm run format:check`를 사용합니다.
 
 백엔드 `develop`에 명세 변경이 머지되면 Actions에서 **API types → Run workflow**를 실행합니다. 워크플로가 타입 변경 PR을 열거나 갱신합니다. 로컬에서는 `npm run api:types`로 같은 명세를 읽습니다. Amplify는 `develop`을 개발 환경에, `main`을 운영 환경에 배포합니다. [타입 생성 워크플로](.github/workflows/api-types.yml) · [공통 협업 규칙](https://github.com/fs14-team3/.github/blob/main/CONTRIBUTING.md)
+
+### 원본 
+> **이 레포는 팀 프로젝트 [fs14-team3/moving-fe](https://github.com/fs14-team3/moving-fe)를 포크한 개인 보관용입니다.**
+> 이슈, PR, 코드 리뷰 기록은 원본 레포에서 볼 수 있습니다.
+>
+> **내가 한 일 (프론트엔드 · PM)**
+>
+> - 공통 레이아웃 · GNB, Button · Input · Modal 공통 컴포넌트
+> - 기사님: 받은 요청 목록(무한 스크롤 · 검색 · 필터), 견적 보내기, 요청 반려, 보낸 견적, 이사 일정 캘린더
+> - 고객: 내 견적 관리(대기 · 받았던 견적, 확정 견적 표시), 리뷰 작성
+> - 추가 기능: 이사 예상 비용 안내(FE · BE), 기사님 이사 일정 캘린더
+> - 내가 올린 PR: [FE PR 목록](https://github.com/fs14-team3/moving-fe/pulls?q=is%3Apr+author%3Akangyeon0413)
